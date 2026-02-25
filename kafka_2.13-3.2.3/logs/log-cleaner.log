@@ -1,0 +1,6 @@
+[2026-02-25 17:19:56,781] INFO Starting the log cleaner (kafka.log.LogCleaner)
+[2026-02-25 17:19:56,842] INFO [kafka-log-cleaner-thread-0]: Starting (kafka.log.LogCleaner)
+[2026-02-25 19:58:55,770] INFO Shutting down the log cleaner. (kafka.log.LogCleaner)
+[2026-02-25 19:58:55,773] INFO [kafka-log-cleaner-thread-0]: Shutting down (kafka.log.LogCleaner)
+[2026-02-25 19:58:55,774] INFO [kafka-log-cleaner-thread-0]: Stopped (kafka.log.LogCleaner)
+[2026-02-25 19:58:55,774] INFO [kafka-log-cleaner-thread-0]: Shutdown completed (kafka.log.LogCleaner)
